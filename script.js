@@ -104,7 +104,7 @@ const translations = {
     "edu-3-title":     "Master of Arts, TEFL",
     "edu-3-place":     "Faculty of Literature & Humanities, Persian Gulf University",
     experience:        "Work Experience",
-    "exp-1-date":  "June 2024 – May 2026",
+    "exp-1-date":  "June 2024 – Jan 2027",
     "exp-1-title": "Head of English Department & Lecturer — WOU",
     "exp-1-1": "Led departmental strategy, planning, and operations.",
     "exp-1-2": "Oversaw academic programs and ensured quality delivery.",
@@ -241,7 +241,7 @@ const translations = {
 
     /* Footer */
     "footer-tagline": "Educator · Researcher · Writer · Developer",
-    footer:           "© 2025-2026 Esmatullah Akbari. All rights reserved.",
+    footer:           "© 2025-2027 Esmatullah Akbari. All rights reserved.",
   },
 
   fa: {
@@ -318,7 +318,7 @@ const translations = {
         "edu-3-title":     "ماستر، آموزش زبان انگلیسی (TEFL)",
     "edu-3-place":     "دانشکده ادبیات و علوم انسانی، دانشگاه خلیج فارس",
     experience:        "تجربه کاری",
-    "exp-1-date":  "خرداد ۱۴۰۳ – اردیبهشت ۱۴۰۵",
+    "exp-1-date":  "خرداد ۱۴۰۳ – بهمن ۱۴۰۵",
     "exp-1-title": "آمر دیپارتمنت انگلیسی و مدرس — WOU",
     "exp-1-1": "رهبری استراتژی، برنامه‌ریزی و عملیات دیپارتمنت.",
     "exp-1-2": "نظارت بر برنامه‌های آکادمیک و اطمینان از ارائه با کیفیت.",
